@@ -1,0 +1,9 @@
+name: t1-7c1e9a
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello
